@@ -18,10 +18,16 @@ WhatsApp orders: **0703 598 9700**
 ## Structure
 
 ```
-index.html   the whole app: markup, styles and script in one file
+index.html   markup and styles
+app.js       all shop logic and data (products, zones, WhatsApp, proof of delivery)
+fonts/       Archivo font files, self-hosted
 img/         product, hero and CEO photos (JPEG, resized for mobile data)
 README.md
 ```
+
+## Live test copy
+
+https://apptest.mabrigkorie.org/Nonso/ (served from the `public/Nonso/` folder of the APPTEST repo on Cloudflare).
 
 ## Running it
 
@@ -37,7 +43,7 @@ Import this repository in Vercel with the **Other** framework preset, no build c
 
 ## Editing shop details
 
-All shop data sits near the top of the `<script>` at the end of `index.html`:
+All shop data sits near the top of `app.js`:
 
 | Setting | What it controls |
 |---|---|
